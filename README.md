@@ -102,4 +102,4 @@ curl -X POST http://localhost:8080/api/users \
 |-------|------|
 | Name  | Required, 2 to 100 characters |
 | Email | Required, valid format, unique |
-| Phone | Required, 10 to 13 digits (optional leading `+`) |
+| Phone | Required, 10 digits (optional leading `+`) |
